@@ -73,9 +73,6 @@
 ---
 
 ### 📊 GitHub Activity
-
-### 📊 GitHub Activity
-
 <div align="center">
   <img height="165" src="https://github-stats-extended.vercel.app/api?username=YOUR_NEW_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="Rupesh's GitHub Stats" />
   <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=YOUR_NEW_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
