@@ -75,7 +75,7 @@
 ### 📊 GitHub Activity
 <div align="center">
   <img height="165" src="https://github-stats-extended.vercel.app/api?username=Rupeshvardhan&show_icons=true&theme=tokyonight&hide_border=true" alt="Rupesh's GitHub Stats" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Rupeshvardhan&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="1653" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Rupeshvardhan&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
 <div align="center">
