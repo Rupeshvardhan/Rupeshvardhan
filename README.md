@@ -79,6 +79,6 @@
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_NEW_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=Rupeshvardhan&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
